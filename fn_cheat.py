@@ -1,28 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-=====================================================================
- FORTNITE PY-CHEAT  -  single file, external, screen-based
-=====================================================================
- Aimbot + ESP + Triggerbot for Fortnite, written entirely in Python,
- with a full rebindable keybind system (keys AND mouse buttons).
-
- SETUP
-   1. Fortnite -> Display -> Windowed Fullscreen (must be, not exclusive)
-   2. Fortnite -> Game UI -> Enemy Highlight / Outline = ON, colour RED
-   3. Double-click this file. Deps install themselves on first run.
-      If that fails you get a dialog with the exact command to run.
-   4. Stand in front of an enemy, press F6 to learn the outline colour.
-   5. Hold V to aim, B for triggerbot, F1 for ESP.
-   6. RIGHT SHIFT opens/closes this panel.
-
- Python 3.12 or 3.13 is recommended. 3.15 works only if wheels exist
- for opencv-python on your build.
-
- Run with --keep-console to keep the log window open.
-=====================================================================
-"""
-
 import os
 import sys
 import json
